@@ -38,3 +38,7 @@ Requires Python 3.9+ (`numpy`, `scipy`, `matplotlib`):
 ```bash
 python -m pip install numpy scipy matplotlib
 python pisot_qb_rfpopt_benchmark.py
+---
+
+## Citation & Archival DOI
+Archived permanently on Zenodo: [https://doi.org/10.5281/zenodo.25150133](https://doi.org/10.5281/zenodo.25150133)
