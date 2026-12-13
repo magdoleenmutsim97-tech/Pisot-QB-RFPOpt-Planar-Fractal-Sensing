@@ -4,7 +4,7 @@ Official reproducible Python implementation and numerical benchmarks for the man
 **"Diophantine Quasi-Brillouin Riesz-Kernel Sensing and Beurling-Calibrated Sparse Recovery on Planar Pisot Self-Similar Measures with Dense Rotations"**  
 **Author:** Magdoleen Mutseam Mudawi — Department of Mathematics, Sudan International University, Khartoum, Sudan  
 **ORCID:** [0009-0002-7409-9835](https://orcid.org/0009-0002-7409-9835)
-
+[[DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25150133.svg)](https://doi.org/10.5281/zenodo.25150133)
 ---
 
 ## Overview
